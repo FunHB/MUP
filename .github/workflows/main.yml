@@ -9,8 +9,8 @@ jobs:
       - uses: quarto-dev/quarto-actions/setup@v2
         with:
           tinytex: true
-      - run: quarto render asd.ipynb --execute --to pdf
+      - run: quarto render project.ipynb --execute --to html
       - uses: actions/upload-artifact@v7
         with:
-          path: asd.pdf
+          path: project.html
           archive: false
